@@ -140,7 +140,7 @@ class FileUtils:
         
         Args:
             directory: Directory path
-            extension: File extension to filter (e.g., '.jpg')
+            extension: File extension to filter (e.g., '.jpeg')
         
         Returns:
             List of file paths
